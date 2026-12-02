@@ -5,14 +5,15 @@ build-backend = "hatchling.build"
 [project]
 name = "smartroute-ai"
 version = "0.1.0"
-description = "Local-first, embeddable LLM prompt router with per-project adaptive learning."
+description = "In-process, embeddable LLM prompt router with <10ms heuristic classification, closed-loop EMA adaptation, and local SQLite WAL persistence."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [{ name = "Pushkar Prabhath and SmartRoute contributors" }]
-keywords = ["llm", "routing", "prompts", "openai", "anthropic", "groq"]
+keywords = ["llm", "router", "prompt-routing", "openai", "anthropic", "groq", "adaptive", "sqlite", "asyncio"]
 classifiers = [
     "Development Status :: 3 - Alpha",
+    "Framework :: AsyncIO",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
@@ -20,6 +21,7 @@ classifiers = [
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Typing :: Typed",
 ]
@@ -44,6 +46,9 @@ dev = [
 [project.urls]
 Homepage = "https://github.com/PushkarPrabhath27/SmartLLMRouter"
 Repository = "https://github.com/PushkarPrabhath27/SmartLLMRouter"
+Documentation = "https://github.com/PushkarPrabhath27/SmartLLMRouter/tree/main/specs"
+Changelog = "https://github.com/PushkarPrabhath27/SmartLLMRouter/blob/main/CHANGELOG.md"
+Issues = "https://github.com/PushkarPrabhath27/SmartLLMRouter/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["smartroute"]
