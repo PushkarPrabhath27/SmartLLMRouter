@@ -27,10 +27,12 @@ pip install smartroute-ai
 ## 🎬 Demo
 
 <div align="center">
-  <video src="https://github.com/PushkarPrabhath27/SmartLLMRouter/raw/main/assets/SmartRoute_Demo.mp4" controls preload="metadata" width="100%"></video>
+  <a href="https://github.com/PushkarPrabhath27/SmartLLMRouter/blob/main/assets/SmartRoute_Demo.mp4">
+    <img src="https://raw.githubusercontent.com/PushkarPrabhath27/SmartLLMRouter/main/assets/SmartRoute_Demo.gif" alt="SmartRoute Demo — Live Heuristic Classification, Streaming & SQLite Inspection UI" width="100%" />
+  </a>
 </div>
 
-> **Direct link:** [▶ Watch SmartRoute Demo (MP4)](https://github.com/PushkarPrabhath27/SmartLLMRouter/blob/main/assets/SmartRoute_Demo.mp4) — Live walkthrough of sub-10ms heuristic classification, multi-provider streaming, adaptive reputation updates, and the local inspection dashboard.
+> **Full HD Video (with audio):** [▶ SmartRoute_Demo.mp4](https://github.com/PushkarPrabhath27/SmartLLMRouter/blob/main/assets/SmartRoute_Demo.mp4) — Live walkthrough of sub-10ms heuristic classification, multi-provider streaming, adaptive reputation updates, and the local inspection dashboard.
 
 ---
 

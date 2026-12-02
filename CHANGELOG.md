@@ -2,6 +2,14 @@
 
 All notable changes to SmartRoute are documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.1] - 2026-12-02
+
+### Changed
+
+- Upgraded `README.md` with an inline animated demo preview, architecture lifecycle breakdown, inspection UI guide, and full API/configuration reference.
+- Enriched PyPI package metadata (`description`, `keywords`, `classifiers`, and `project.urls`) in `pyproject.toml`.
+- Added tokenless PyPI Trusted Publishing (OIDC) GitHub Actions workflow (`.github/workflows/publish.yml`).
+
 ## [0.1.0] - 2026-09-25
 
 ### Added

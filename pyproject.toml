@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "smartroute-ai"
-version = "0.1.0"
+version = "0.1.1"
 description = "In-process, embeddable LLM prompt router with <10ms heuristic classification, closed-loop EMA adaptation, and local SQLite WAL persistence."
 readme = "README.md"
 requires-python = ">=3.10"
